@@ -143,6 +143,13 @@ For a whole scroll you'll want an Nvidia card with 12 GB, and plenty of memory. 
 
 You don't have to run turnfield to use what it makes. An unrolling is a surface for every winding, the confidence at each point, and the pictures. The embeddings are the 192 numbers for each small patch of papyrus, with where the patch is and its winding number.
 
+**The files are in a public bucket: [redfloatplane-vesuvius-public/turnfield-2.0](https://redfloatplane-vesuvius-public.s3.fr-par.scw.cloud/turnfield-2.0/README.md).** You don't need an account. This downloads one folder from the table:
+
+```
+aws s3 sync --no-sign-request --region fr-par --endpoint-url https://s3.fr-par.scw.cloud \
+  s3://redfloatplane-vesuvius-public/turnfield-2.0/unrollings/PHerc1667 PHerc1667
+```
+
 | Scroll | Heights | Unrolling and confidence | Embeddings |
 |---|---|---|---|
 | PHerc. 1667 | all of it | `unrollings/PHerc1667`, 1.8 GB | `embeddings/PHerc1667`, 13.4 GB |
@@ -151,7 +158,7 @@ You don't have to run turnfield to use what it makes. An unrolling is a surface 
 | PHerc. 1447 | 13,120 to 14,000 | `unrollings/PHerc1447`, 1.0 GB | `embeddings/PHerc1447`, 8.7 GB |
 | Scroll 1 (PHerc. Paris 4) | 8,352 to 9,440 | `unrollings/PHercParis4`, 2.1 GB | `embeddings/PHercParis4`, about 14 GB |
 
-[The data's own readme](https://redfloatplane-vesuvius-public.s3.fr-par.scw.cloud/turnfield-2.0/README.md) has the command to download any of these folders, and says how the files are laid out. This opens one tile of PHerc. 1667's embeddings, and takes the patches on the winding that surface `w+03` follows. The files are packed with LZMA, which numpy reads but some unzip programs don't:
+[The bucket's readme](https://redfloatplane-vesuvius-public.s3.fr-par.scw.cloud/turnfield-2.0/README.md) says how the files are laid out. This opens one tile of PHerc. 1667's embeddings, and takes the patches on the winding that surface `w+03` follows. The files are packed with LZMA, which numpy reads but some unzip programs don't:
 
 ```python
 import numpy as np
