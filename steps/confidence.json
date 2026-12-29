@@ -1,0 +1,14 @@
+{
+ "start": 0.0317,
+ "signs": {
+  "held": 0.3384,
+  "whole": 0.3216,
+  "cover": 5.9044,
+  "double": -1.0854,
+  "double_wide": -0.6896,
+  "other": -0.8176,
+  "apart_wide": -0.4874,
+  "doubt": -5.0612,
+  "doubt_wide": -0.1324
+ }
+}
