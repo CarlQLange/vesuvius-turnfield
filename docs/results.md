@@ -62,6 +62,17 @@ Heights 13,120 to 14,000 were unrolled and scored. This is an ordinary scan with
 
 sheetwalk stays on its sheet more often than turnfield in the rest, which is most of the places (1,353 pieces and 1,446 pairs). The other hand-traced rows are too close to call. There are only three hand-traced windings (58,313 points, and 2,040 small areas for the second row), 87 compressed pieces, and 122 compressed pairs, and we doubt some of the tracing. The last two rows are 47,639 points on 102 small published surfaces from ATLAS-15k. There the other two are ahead, mostly because turnfield is more often missing a surface close by.
 
+We think the two hand-traced rows are too low for all three tools. The traces (w058, w060, and w062) go round clockwise, but as far as we can tell the sheet runs counter-clockwise, so each trace seems to slip onto neighbouring sheets on its way round, mostly in a torn corner. [TurnLinks](https://github.com/marttibot/turnlinks/blob/HEAD/docs/DIRECTIONS.md) spotted the direction first, and our own check agrees. This is how the two rows change if we leave out that part of the traces (100 to 180 degrees):
+
+| | turnfield | Forrest McDonald's | sheetwalk |
+|---|---|---|---|
+| On the right sheet, whole traces | 63.7% | 59.7% | 62.6% |
+| On the right sheet, without the torn corner | 74.0% | 68.5% | 72.1% |
+| Two apart comes out as two, whole traces | 69.9% | 69.0% | 69.7% |
+| Two apart comes out as two, without the torn corner | 77.3% | 75.8% | 76.6% |
+
+The order is the same either way. We chose which part to leave out after seeing where the traces seem to go wrong, so the first table keeps the scores on the whole traces.
+
 The centre turnfield found was about 3.5 mm off at the bottom of this stretch. The scores at those heights were no worse for it, but we haven't run it with the right centre to compare.
 
 ## Scroll 1
