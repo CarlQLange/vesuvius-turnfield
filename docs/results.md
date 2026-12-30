@@ -66,10 +66,8 @@ We think the two hand-traced rows are too low for all three tools. The traces (w
 
 | | turnfield | Forrest McDonald's | sheetwalk |
 |---|---|---|---|
-| On the right sheet, whole traces | 63.7% | 59.7% | 62.6% |
-| On the right sheet, without the torn corner | 74.0% | 68.5% | 72.1% |
-| Two apart comes out as two, whole traces | 69.9% | 69.0% | 69.7% |
-| Two apart comes out as two, without the torn corner | 77.3% | 75.8% | 76.6% |
+| Hand-traced windings: on the right sheet | 63.7% → 74.0% | 59.7% → 68.5% | 62.6% → 72.1% |
+| Hand-traced windings: two apart comes out as two | 69.9% → 77.3% | 69.0% → 75.8% | 69.7% → 76.6% |
 
 The order is the same either way. We chose which part to leave out after seeing where the traces seem to go wrong, so the first table keeps the scores on the whole traces.
 
